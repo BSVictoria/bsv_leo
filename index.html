@@ -92,9 +92,9 @@ section { padding: 88px 0; }
 @media (max-width: 860px) { .start { grid-template-columns: 1fr; } }
 
 /* Program (sötét sáv) */
-#program { background: var(--night); color: var(--on-night); }
-#program .kicker { color: var(--mint); }
-#program .sec-head p { color: var(--on-night-muted); }
+#koncepcio { background: var(--night); color: var(--on-night); }
+#koncepcio .kicker { color: var(--mint); }
+#koncepcio .sec-head p { color: var(--on-night-muted); }
 .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .pillar { background: var(--night-2); border: 1px solid color-mix(in srgb, var(--on-night) 10%, transparent); border-radius: 16px; padding: 26px; display: grid; gap: 12px; align-content: start; position: relative; overflow: hidden; transition: border-color .25s ease, transform .25s ease; }
 .pillar:hover { border-color: color-mix(in srgb, var(--mint) 60%, transparent); transform: translateY(-3px); }
@@ -227,6 +227,78 @@ section { padding: 88px 0; }
 @media (max-width: 520px) { .contact { grid-template-columns: 1fr; } }
 footer { background: var(--night); color: var(--on-night-muted); font-size: .85rem; padding: 0 0 40px; }
 footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, transparent); padding-top: 22px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* --- v2 kiegészítések --- */
+.goals-line { display: flex; flex-wrap: wrap; gap: 10px; }
+.goals-line span { padding: 8px 16px; border-radius: 999px; font-size: .9rem; font-weight: 600; color: #fff; border: 1px solid color-mix(in srgb, var(--on-night) 25%, transparent); background: color-mix(in srgb, var(--on-night) 6%, transparent); }
+.goals-line span b { color: var(--mint); font-weight: 600; }
+.trends { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+.trend { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: grid; gap: 10px; align-content: start; }
+.trend .t-ico { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); color: var(--accent); font-weight: 700; font-family: var(--display); }
+.trend h3 { font-size: 1.15rem; font-weight: 600; }
+.trend p { margin: 0; color: var(--muted); font-size: .95rem; }
+.base { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.base article { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: grid; gap: 10px; align-content: start; }
+.base .tag { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--mint); }
+.base article.grow .tag { color: var(--accent); }
+.base h3 { font-size: 1.2rem; font-weight: 600; }
+.base ul { margin: 0; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; font-size: .95rem; }
+@media (max-width: 860px) { .trends, .base { grid-template-columns: 1fr; } }
+
+.goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.goal-card { background: var(--night-2); border: 1px solid color-mix(in srgb, var(--on-night) 10%, transparent); border-radius: 18px; padding: 28px; display: grid; gap: 14px; align-content: start; }
+.goal-card .gnum { font-family: var(--display); font-weight: 600; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--mint); }
+.goal-card h3 { font-size: 1.55rem; font-weight: 600; color: #fff; }
+.goal-card .lede { margin: 0; color: var(--on-night); }
+.goal-card ul { margin: 0; padding-left: 18px; color: var(--on-night-muted); font-size: .93rem; display: grid; gap: 6px; }
+.goal-card ul b { color: #fff; font-weight: 600; }
+.goal-card .out { margin: 0; padding-top: 12px; border-top: 1px dashed color-mix(in srgb, var(--on-night) 18%, transparent); font-size: .9rem; color: var(--on-night); }
+.goal-card .out b { color: var(--mint); font-weight: 600; }
+@media (max-width: 960px) { .goals { grid-template-columns: 1fr; } }
+.flag-head { margin: 56px 0 6px; display: grid; gap: 8px; }
+.flag-head h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 600; color: #fff; }
+.flag-head p { margin: 0; color: var(--on-night-muted); max-width: 62ch; }
+
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.board article { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 26px; display: grid; gap: 12px; align-content: start; }
+.board h3 { font-size: 1.2rem; font-weight: 600; }
+.board ul { margin: 0; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; font-size: .95rem; }
+.board ul b { color: var(--ink); font-weight: 600; }
+.board p { margin: 0; color: var(--muted); font-size: .95rem; }
+.board article.money { background: var(--accent); border-color: var(--accent); color: #fff; }
+.board article.money ul, .board article.money p { color: #DCE4FF; }
+.board article.money ul b { color: #fff; }
+.board article.money .promise { font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: #fff; line-height: 1.3; }
+.metrics { margin-top: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; display: grid; gap: 12px; }
+.metrics h3 { font-size: 1.1rem; font-weight: 600; }
+.metrics .m-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.metrics .m-list span { padding: 7px 13px; border-radius: 999px; font-size: .88rem; background: color-mix(in srgb, var(--accent) 8%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
+.metrics p { margin: 0; color: var(--muted); font-size: .92rem; }
+@media (max-width: 960px) { .board { grid-template-columns: 1fr; } }
+
+.road .quick { margin-top: 6px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--mint) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--mint) 35%, transparent); font-size: .9rem; color: var(--ink); }
+.road .quick b { color: #0B8A6C; }
+
+.proof { display: grid; gap: 16px; }
+.proof-row { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: start; padding-top: 22px; border-top: 1px solid var(--line); }
+.proof-row > h3 { font-size: 1.15rem; font-weight: 600; }
+.proof-row > h3 small { display: block; font-family: var(--body); font-size: .85rem; font-weight: 400; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.proof-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (max-width: 860px) { .proof-row { grid-template-columns: 1fr; gap: 12px; } .proof-cards { grid-template-columns: 1fr; } }
+
+.split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; }
+.split h3.col { font-size: 1.2rem; font-weight: 600; margin-bottom: 12px; }
+.talk-list { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+.talk-list li { display: grid; grid-template-columns: 56px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.talk-list .y { font-family: var(--display); font-weight: 600; color: var(--accent); }
+.talk-list b { font-weight: 600; display: block; line-height: 1.4; }
+.talk-list span { font-size: .88rem; color: var(--muted); }
+.path li { grid-template-columns: 110px 1fr; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+
+.closing { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--mint); border-radius: 16px; padding: 30px 34px; margin-top: 8px; }
+.closing p { margin: 0; font-family: var(--display); font-weight: 600; font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.35; max-width: 50ch; }
+.closing span { display: block; margin-top: 10px; color: var(--muted); font-size: .95rem; }
 </style>
 </head>
 <body>
@@ -235,11 +307,11 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
   <div class="wrap">
     <a class="brand" href="#top"><i aria-hidden="true"></i>Berberovics-Sóvári Viktória</a>
     <ul>
-      <li><a href="#kiindulas">Kiindulópont</a></li>
-      <li><a href="#program">Program</a></li>
+      <li><a href="#most">Miért most</a></li>
+      <li><a href="#koncepcio">Koncepció</a></li>
+      <li><a href="#elnokseg">Együttműködés</a></li>
       <li><a href="#utemterv">Ütemterv</a></li>
       <li><a href="#miert">Miért én</a></li>
-      <li><a href="#referenciak">Referenciák</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
   </div>
@@ -252,8 +324,13 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
       <div class="eyebrow">Ügyvezetői koncepció · LEO</div>
       <h1>A LEO tudása többet ér, mint amennyit <em>ma a piac lát belőle.</em></h1>
       <p>2014 óta dolgozom a LEO szakmai munkacsoportjaiban, és látom, mennyi kiemelkedő szakember és értékes tudás van az egyesületben. <strong>Ügyvezetőként azon dolgoznék, hogy ez a tudás látható, elérhető és értékesíthető legyen</strong>, a LEO pedig a hazai létesítménygazdálkodás innovációs és szakmai központjává váljon.</p>
+      <div class="goals-line" aria-label="A koncepció három célja">
+        <span><b>01</b> Látható LEO</span>
+        <span><b>02</b> Értékteremtő LEO</span>
+        <span><b>03</b> Befolyásos LEO</span>
+      </div>
       <div class="cta">
-        <a class="btn primary" href="#program">A programom</a>
+        <a class="btn primary" href="#koncepcio">A koncepcióm</a>
         <a class="btn ghost" href="#kapcsolat">Kapcsolatfelvétel</a>
       </div>
     </div>
@@ -267,17 +344,34 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
 </header>
 
 <main>
-<section id="kiindulas">
+<section id="most">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">Kiindulópont</div>
-      <h2>Erős alapokra építhetünk</h2>
-      <p>A LEO-nak megvan mindaz, amire egy meghatározó szakmai szervezet épülhet. A következő lépés az, hogy ezt a piac, a döntéshozók és a következő szakmai generáció is lássa.</p>
+      <div class="kicker">Miért most</div>
+      <h2>A szakma átalakul, és ez a LEO nagy lehetősége</h2>
+      <p>A létesítménygazdálkodás jelentősége soha nem volt ekkora. Most dől el, ki lesz a szakma meghatározó hangja és tudásközpontja.</p>
     </div>
-    <div class="start">
+    <div class="trends">
+      <article class="trend">
+        <span class="t-ico">01</span>
+        <h3>Fenntarthatóság és szabályozás</h3>
+        <p>Az uniós épületenergetikai előírások és az ESG-elvárások az üzemeltetést stratégiai kérdéssé teszik. A cégeknek mérhető adatokra és megbízható módszertanra van szükségük.</p>
+      </article>
+      <article class="trend">
+        <span class="t-ico">02</span>
+        <h3>Adat, digitalizáció, MI</h3>
+        <p>A CAFM/IWMS rendszerek, a BIM és a mesterséges intelligencia átalakítja a működést. Aki az adatot kezeli, az alakítja a szakmai standardokat.</p>
+      </article>
+      <article class="trend">
+        <span class="t-ico">03</span>
+        <h3>Az állam mint FM-megrendelő</h3>
+        <p>Az állami kórházak üzemeltetése központosítva működik, a közszféra egyre nagyobb és tudatosabb megrendelő. Szakmai partnerre van szüksége.</p>
+      </article>
+    </div>
+    <div class="base">
       <article>
-        <span class="tag">Ami megvan</span>
-        <h3>Tudás, közösség, eredmények</h3>
+        <span class="tag">Erős alapok</span>
+        <h3>Amire építhetünk</h3>
         <ul>
           <li>Több mint 60 tagvállalat és hat szakmai munkacsoport</li>
           <li>FM Benchmarking, LEO 310 BIM-ajánlás, MÉRTÉK rendszer</li>
@@ -286,100 +380,72 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
           <li>EuroFM-tagság és az idei évben jelentősen megújult kommunikáció</li>
         </ul>
       </article>
-      <article>
-        <span class="tag">Ami még kiaknázatlan</span>
-        <h3>Láthatóság és piaci jelenlét</h3>
+      <article class="grow">
+        <span class="tag">Növekedési lehetőségek</span>
+        <h3>Ahol a legtöbbet léphetünk előre</h3>
         <ul>
-          <li>A szakmai anyagok nagy része az egyesületen belül marad</li>
-          <li>A Benchmarking kiadványon túl kevés termék jut el a piacra</li>
-          <li>A LEO hangja ritkán ér el a jogalkotókig</li>
-          <li>Az új tagok és a fiatal szakemberek számára az egyesület még kevéssé nyitott és látható</li>
+          <li>A szakmai anyagok nagy része az egyesületen belül marad, pedig a piac is igényelné őket</li>
+          <li>A Benchmarking kiadvány sikerét több termékre is kiterjeszthetjük</li>
+          <li>A jogalkotás felé a LEO még nagyobb szerepet vállalhat</li>
+          <li>Az új tagok és a fiatal szakemberek felé még nyitottabbá és láthatóbbá válhatunk</li>
         </ul>
-      </article>
-      <article class="goal">
-        <span class="tag">A cél</span>
-        <h3>A LEO legyen az első hely, ahová a szakma fordul.</h3>
-        <p>A megrendelők, a döntéshozók és a fiatal szakemberek is a LEO-hoz forduljanak, ha létesítménygazdálkodásról vagy épületüzemeltetésről van szó: adatért, tudásért, szakértőért és közösségért.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="program">
+<section id="koncepcio">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">Ügyvezetői program</div>
-      <h2>Hat pillér, amelyre a megújulást építeném</h2>
-      <p>A pillérek egymást erősítik: a kommunikáció láthatóvá teszi a tudást, az értékesítés bevételt teremt belőle, a partnerségek pedig súlyt adnak a LEO hangjának.</p>
+      <div class="kicker">A koncepció</div>
+      <h2>Három cél, amelyre a megújulást építeném</h2>
+      <p>A célok egymást erősítik: a láthatóság keresletet teremt, az értékteremtés bevételt, a befolyás pedig súlyt ad a LEO hangjának.</p>
     </div>
-    <div class="pillars">
-      <article class="pillar">
-        <span class="num">01</span>
-        <h3>Marketing és kommunikáció</h3>
+    <div class="goals">
+      <article class="goal-card">
+        <span class="gnum">01 · Látható LEO</span>
+        <h3>Mindenki ismerje a LEO tudását</h3>
         <p class="lede">Rendszeres, célzott és felismerhető jelenlét, az idei kommunikációs megújulás eredményeire építve.</p>
         <ul>
-          <li>Éves tartalomnaptár célcsoportonként: tagok, megrendelők, döntéshozók, fiatalok</li>
-          <li>Heti LinkedIn-jelenlét és hírlevél a munkacsoportok eredményeiből</li>
-          <li>Médiapartnerség a Portfolióval: szakmai cikkek és LEO-szekció a konferenciákon</li>
-          <li>A LEO szakértői arcainak felépítése, előadói kör</li>
+          <li><b>Tartalomnaptár</b> célcsoportonként: tagok, megrendelők, döntéshozók, fiatalok</li>
+          <li><b>LinkedIn és hírlevél</b> heti ritmusban, a munkacsoportok eredményeiből</li>
+          <li><b>Portfolio-médiapartnerség:</b> szakmai cikkek és LEO-szekció a konferenciákon</li>
+          <li><b>Nemzetközi jelenlét:</b> a EuroFM-tagság aktív kihasználása, kapcsolat a GEFMA-val, az IWFM-mel és az IFMA-val</li>
+          <li><b>Nyitott közösség:</b> fiatal szakemberek klubja, mentorprogram, LEO Körök</li>
         </ul>
+        <p class="out"><b>Eredmény:</b> több új tag, fiatalabb tagság, erősebb szakmai márka.</p>
       </article>
-      <article class="pillar">
-        <span class="num">02</span>
-        <h3>Értékesítés: a tudásból termék</h3>
+      <article class="goal-card">
+        <span class="gnum">02 · Értékteremtő LEO</span>
+        <h3>A tudásból termék legyen</h3>
         <p class="lede">A munkacsoportok anyagai ne a fióknak készüljenek, hanem a piacnak.</p>
         <ul>
-          <li>Termékkatalógus a meglévő tudásból: kiadványok, Jogtár, LEO 310, hangulatindex</li>
-          <li>Adattár-előfizetés és egyedi benchmark-riportok tagoknak és nem tagoknak</li>
-          <li>Folyamatos, adatalapú LEO-minősítés (részletesen lent)</li>
-          <li>Partner- és szponzorcsomagok a rendezvényekhez</li>
+          <li><b>Termékkatalógus</b> a meglévő tudásból: kiadványok, Jogtár, LEO 310, hangulatindex</li>
+          <li><b>Adattár-előfizetés</b> és egyedi benchmark-riportok tagoknak és nem tagoknak</li>
+          <li><b>Élő LEO-minősítés</b> folyamatos, adatalapú audittal</li>
+          <li><b>LEO Szakértői Testület:</b> megbízásra igénybe vehető tanácsadói csapat</li>
+          <li><b>Partner- és szponzorcsomagok</b> a rendezvényekhez</li>
         </ul>
-        <p class="why"><b>Jó gyakorlat:</b> a német GEFMA díj ellenében értékesíti szakmai irányelveit, és tanúsítási programokat működtet.</p>
+        <p class="out"><b>Eredmény:</b> kiszámítható saját bevételek. Jó gyakorlat: a német GEFMA díj ellenében értékesíti az irányelveit, és tanúsítási programokat működtet.</p>
       </article>
-      <article class="pillar">
-        <span class="num">03</span>
-        <h3>Szakmai szövetségek</h3>
-        <p class="lede">Az ágazat szereplői sokszor ugyanazokkal a gondokkal küzdenek. Közösen erősebb a hangunk.</p>
-        <ul>
-          <li><b>MATISZ:</b> munkaerőhiány, közbeszerzési minőségi szempontok</li>
-          <li><b>MABISZ:</b> karbantartás és kármegelőzés, épületkockázatok</li>
-          <li><b>KSZGYSZ:</b> hulladékgazdálkodás, körforgásos működés, ESG</li>
-          <li>Közös állásfoglalások, kutatások és rendezvények</li>
-        </ul>
-      </article>
-      <article class="pillar">
-        <span class="num">04</span>
+      <article class="goal-card">
+        <span class="gnum">03 · Befolyásos LEO</span>
         <h3>A szakma hangja a döntéshozóknál</h3>
-        <p class="lede">A LEO szakértelmével megalapozott jogszabályi és szakpolitikai javaslatok.</p>
+        <p class="lede">Közös fellépés a társszövetségekkel és megalapozott javaslatok a jogalkotóknak.</p>
         <ul>
-          <li>Rendszeres párbeszéd a kormányzattal: üzemeltetési standardok, közbeszerzés, energetika, ESG</li>
-          <li>LEO Szakértői Testület: tagokból álló tanácsadói csapat, amely megbízásra is igénybe vehető</li>
-          <li>Szakmai vélemények jogszabálytervezetekhez</li>
+          <li><b>Társszövetségek:</b> MATISZ (munkaerő, közbeszerzés), MABISZ (kármegelőzés, épületkockázatok), KSZGYSZ (hulladékgazdálkodás, ESG)</li>
+          <li><b>Rendszeres párbeszéd a kormányzattal:</b> üzemeltetési standardok, közbeszerzés, energetika</li>
+          <li><b>Szakmai vélemények</b> a jogszabálytervezetekhez</li>
+          <li><b>Az adattár</b> mint a javaslatok tényalapja</li>
         </ul>
-        <p class="why"><b>Példa:</b> a Közbeszerzési Hatóság takarítási zöld beszerzési útmutatója a MATISZ felmérésére épít. A szakmai szervezetek adatai így válnak szabályozássá.</p>
+        <p class="out"><b>Példa:</b> a Közbeszerzési Hatóság takarítási zöld beszerzési útmutatója a MATISZ felmérésére épít. A szakmai szervezetek adatai így válnak szabályozássá.</p>
       </article>
-      <article class="pillar">
-        <span class="num">05</span>
-        <h3>Nemzetközi kapcsolatok</h3>
-        <p class="lede">Európai jó gyakorlatok átvétele és a magyar FM bemutatása külföldön.</p>
-        <ul>
-          <li>A meglévő EuroFM-tagság aktív kihasználása: jó gyakorlatok, előadók, közös projektek</li>
-          <li>Kapcsolat a GEFMA-val, az IWFM-mel és az IFMA-val: irányelvek, minősítések, fiatal szakemberek programjai</li>
-          <li>Közös rendezvények, előadócsere, közös kutatás</li>
-        </ul>
-        <p class="why"><b>Lehetőség:</b> a EuroFM több mint 30 ország 80 000 szakemberét köti össze.</p>
-      </article>
-      <article class="pillar">
-        <span class="num">06</span>
-        <h3>Adat, tudás és nyitott közösség</h3>
-        <p class="lede">Egy helyen minden tudás, és egy közösség, amelyhez érdemes csatlakozni.</p>
-        <ul>
-          <li>Az adattár mint a LEO központi tudásplatformja: adatgyűjtések, kutatások, kiadványok, dokumentumok</li>
-          <li>Kereshető tagi tudástár, évente adatalapú piaci jelentés</li>
-          <li>Fiatal szakemberek klubja és mentorprogram</li>
-          <li>Nyitott rendezvények az új tagok és a partnerek számára, köztük az országos LEO Körök</li>
-        </ul>
-      </article>
+    </div>
+
+    <div class="flag-head">
+      <span class="cert-kicker">Két zászlóshajó</span>
+      <h3>Két kezdeményezés, amely a hármat összeköti</h3>
+      <p>Ezek adnák a LEO új arcát: mindkettő épít az adattárra, bevételt vagy tagságot hoz, és a piacon is egyedi.</p>
     </div>
     <div class="cert">
       <div class="cert-text">
@@ -434,22 +500,68 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
   </div>
 </section>
 
-<section id="utemterv">
+<section id="elnokseg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Együttműködés az elnökséggel</div>
+      <h2>Így dolgoznék az elnökséggel</h2>
+      <p>Az ügyvezető tehermentesíti az önkéntes elnökséget: az elnökség megadja az irányt, én végrehajtom, és rendszeresen beszámolok.</p>
+    </div>
+    <div class="board">
+      <article>
+        <h3>Világos szerepek</h3>
+        <ul>
+          <li><b>Elnökség:</b> stratégia, prioritások, döntések</li>
+          <li><b>Ügyvezető:</b> végrehajtás, operatív működés, értékesítés, partnerkapcsolatok</li>
+          <li><b>Munkacsoportok:</b> szakmai tartalom, amelyet az ügyvezetés a piacra visz</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Átlátható beszámolás</h3>
+        <ul>
+          <li>Havi rövid beszámoló az elnökségnek</li>
+          <li>Negyedéves mutatótábla a vállalt célokról, akár a LEO saját adattárából</li>
+          <li>Éves terv és költségvetés-javaslat az elnökség jóváhagyására</li>
+        </ul>
+      </article>
+      <article class="money">
+        <h3>A pozíció kitermeli önmagát</h3>
+        <p class="promise">Célom, hogy két éven belül az új bevételek fedezzék az ügyvezetői pozíció költségét.</p>
+        <ul>
+          <li>Termékek és adattár-előfizetés</li>
+          <li>Minősítési díjak és auditorképzés</li>
+          <li>Szponzoráció és rendezvények</li>
+          <li>A Szakértői Testület megbízásai</li>
+        </ul>
+      </article>
+    </div>
+    <div class="metrics">
+      <h3>Mérőszámok, amelyekre elszámoltatható vagyok</h3>
+      <div class="m-list">
+        <span>Saját bevételek aránya</span><span>Taglétszám és tagmegtartás</span><span>Értékesített termékek</span><span>Minősített tagvállalatok</span><span>Rendezvények résztvevői</span><span>Médiamegjelenések és online elérés</span>
+      </div>
+      <p>A célértékeket az elnökséggel közösen, a jövő évi költségvetés alapján rögzítenénk az első 100 napban.</p>
+    </div>
+  </div>
+</section>
+
+<section id="utemterv" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Ütemterv</div>
-      <h2>Az első 100 naptól a harmadik évig</h2>
-      <p>Gyors, látható első lépések, majd fokozatosan felépülő, tartós rendszerek.</p>
+      <h2>Előbb meghallgatok, aztán építek</h2>
+      <p>Az első lépés a közös célok rögzítése. Utána gyors, látható eredmények, majd fokozatosan felépülő, tartós rendszerek.</p>
     </div>
     <div class="road">
       <article>
         <div class="when">Első 100 nap</div>
         <ul>
-          <li>Egyeztetés az elnökséggel, a munkacsoportokkal és a tagvállalatokkal</li>
+          <li><b>Stratégiai workshopok az elnökséggel:</b> közös célok, prioritások és mérőszámok</li>
+          <li>Személyes egyeztetés minden munkacsoport-vezetővel és a kulcs-tagvállalatokkal</li>
           <li>A meglévő tudásanyagok és termékek felmérése</li>
-          <li>Kommunikációs naptár és célcsoport-térkép</li>
           <li>Első egyeztetések a Portfolióval, a társszövetségekkel és a EuroFM-mel</li>
         </ul>
+        <div class="quick"><b>Gyors eredmények:</b> termékcsomag a webshopban, heti LinkedIn-sorozat a munkacsoportok eredményeiből, az első LEO Kör-este próbaként.</div>
       </article>
       <article>
         <div class="when">Első év</div>
@@ -458,15 +570,15 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
           <li>Közös szakmai rendezvények a társszövetségekkel</li>
           <li>A LEO Szakértői Testület felállítása</li>
           <li>Első szakpolitikai javaslatcsomag</li>
-          <li>Az adattár mint tudásplatform elindítása, fiatal szakemberek klubja</li>
+          <li>Az adattár mint tudásplatform, fiatal szakemberek klubja</li>
           <li>A LEO-minősítés módszertana és pilot néhány tagvállalattal</li>
           <li>Az első országos LEO Kör-este</li>
         </ul>
       </article>
       <article>
-        <div class="when">Harmadik év</div>
+        <div class="when">Második év</div>
         <ul>
-          <li>Kiszámítható, saját bevételekre épülő működés</li>
+          <li>Kiszámítható, saját bevételekre épülő működés, amely fedezi az ügyvezetés költségét</li>
           <li>Az élő LEO-minősítés a piacon, automatizált adatkapcsolattal</li>
           <li>Rendszeres nemzetközi együttműködések</li>
           <li>A LEO mint a kormányzat elsődleges FM szakmai partnere</li>
@@ -477,123 +589,103 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
   </div>
 </section>
 
-<section id="miert" style="padding-top:0">
+<section id="miert">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Miért én</div>
       <h2>Belülről ismerem, kívülről is látom</h2>
-      <p>Tizenkét éve dolgozom a LEO-ban, és közben a szakma szinte minden oldalát megismertem: az üzemeltetést, a szoftvert, a vállalkozást és a közösségszervezést.</p>
+      <p>Tizenkét éve dolgozom a LEO-ban, közben a szakma szinte minden oldalát megismertem: az üzemeltetést, a szoftvert, a vállalkozást és a közösségszervezést. A koncepció nagy része nem terv, hanem a már elkezdett munkám folytatása.</p>
     </div>
-    <div class="why-grid">
-      <div class="why-card in">
-        <h3>A LEO-ban eddig</h3>
-        <ul>
-          <li><span><b>Benchmarking munkacsoport:</b> az FM Benchmarking I–V. kötetek társszerzője, az adattár fejlesztésének projektvezetője. A kötetek előkészítési ideje két évről hat hónapra rövidülhet.</span></li>
-          <li><span><b>Stratégiai és értékalapú üzemeltetés munkacsoport:</b> 2026-ban Győri Gyulával alapítottuk, társvezetője vagyok. Eredményei: a MÉRTÉK rendszer, a döntési kockázati mátrix és az etikus üzemeltetés kézikönyve.</span></li>
-          <li><span><b>PropTech munkacsoport:</b> részt veszek a LEO 310 BIM-ajánlások kidolgozásában.</span></li>
-          <li><span><b>Rendezvények:</b> panelbeszélgetés a LEO 10 éves jubileumán, előadás a LEO szakmai reggelin.</span></li>
+    <div class="proof">
+      <div class="proof-row">
+        <h3>A LEO-ban letett eredmények<small>Ezekre építenék ügyvezetőként</small></h3>
+        <div class="proof-cards">
+          <article class="ref leo">
+            <div class="meta">Benchmarking munkacsoport · 12 éve</div>
+            <h3>FM benchmarking adattár</h3>
+            <p>Az FM Benchmarking I–V. kötetek társszerzője vagyok. A mintegy 1500 épületet tartalmazó adatbázis szoftverét az ötlettől a megvalósításig koordináltam.</p>
+            <p class="result">Fél év alatt készült el, és a kötetek előkészítését <b>két évről hat hónapra</b> rövidíti.</p>
+          </article>
+          <article class="ref leo">
+            <div class="meta">Stratégiai és értékalapú üzemeltetés · 2026–</div>
+            <h3>Alapító társvezető</h3>
+            <p>Győri Gyulával azért alapítottuk a munkacsoportot, hogy az épületüzemeltetést stratégiai szintre emeljük.</p>
+            <p class="result">A <b>MÉRTÉK rendszer</b>, a döntési kockázati mátrix és az etikus üzemeltetés kézikönyve.</p>
+          </article>
+          <article class="ref leo">
+            <div class="meta">PropTech munkacsoport · 2025–2026</div>
+            <h3>LEO 310 BIM-ajánlás</h3>
+            <p>Részt veszek az ajánlások kidolgozásában. Az 1.0-s verzió 2025 novemberében jelent meg, a 2.0-s 2026-ban készül.</p>
+          </article>
+          <article class="ref leo">
+            <div class="meta">LEO 10 éves jubileum · 2023</div>
+            <h3>„A jövő benchmark-kutatása” panel</h3>
+            <p>Décsi Gábor moderálásával, Ruzsinszki Tiborral és Kuczogi Lászlóval. Az akkor felvázolt jövőkép azóta az adattárban valósult meg.</p>
+          </article>
+        </div>
+      </div>
+      <div class="proof-row">
+        <h3>Szakmai háttér<small>A terepi üzemeltetéstől a szoftverig</small></h3>
+        <div class="proof-cards">
+          <article class="ref">
+            <div class="meta">Kraft FM Kft. · 2013–2019</div>
+            <h3>Üzemeltetési projektvezetés</h3>
+            <p>GDF SUEZ, Dunamenti Erőmű, irodaházak, különleges projektek, valamint országos hibaelhárítási és karbantartási hálózat a UPC és az Euronics számára.</p>
+            <p class="result">Az éves tervszámok rendszeres, <b>25–30%-os túlteljesítése</b>.</p>
+          </article>
+          <article class="ref">
+            <div class="meta">ArchiFM International Kft. · 2021–2024</div>
+            <h3>CAFM-bevezetések</h3>
+            <p>ELTE, Corvinus Egyetem, MNB Ingatlan, Várkapitányság, Nemzetbiztonsági Szakszolgálat, MR Közösségi Lakásalap, Gránit-Pólus (Westend).</p>
+            <p class="result">Digitális átállás és az <b>ArchiFM Adattárház</b> kialakítása.</p>
+          </article>
+          <article class="ref">
+            <div class="meta">Bee Wise Kft. · IBM TRIRIGA · 2024–</div>
+            <h3>IWMS a kórházüzemeltetésben</h3>
+            <p>A Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetése, a Semmelweis Egyetem pilotprojektje és a Yettel.</p>
+            <p class="result">Digitális elszámolás <b>elektronikus teljesítésigazolással</b>.</p>
+          </article>
+          <article class="ref">
+            <div class="meta">Vállalkozás, kommunikáció, közösség</div>
+            <h3>Amit még hozok</h3>
+            <p>Két vállalkozást építettem fel a nulláról. TED-nagykövetként országosan egy időben zajló beszélgetős esteket szerveztem. A PET Kupában a vállalati kapcsolatok munkacsoport tagja és a szemléletformálás és oktatás munkacsoport vezetője voltam, valamint én szerveztem meg az I. Marosi PET Kupát.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="palya" style="padding-top:0">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h3 class="col">Életút</h3>
+        <ol class="path">
+          <li><span class="yr">2024 –</span><div><h3>IT projektmenedzser, FM szakértő · Bee Wise Kft.</h3></div></li>
+          <li><span class="yr">2021 – 2024</span><div><h3>Senior projektmenedzser, FM szakértő · ArchiFM International Kft.</h3></div></li>
+          <li><span class="yr">2019 – 2022</span><div><h3>Ügyvezető · Karma Modell Kft. · egyéni vállalkozó</h3><p>A budapesti Garbhadípa Akadémia és a nyíregyházi Energiaközpont felépítése.</p></div></li>
+          <li><span class="yr">2013 – 2019</span><div><h3>Üzemeltetési projektvezető · Kraft FM Kft.</h3></div></li>
+          <li><span class="yr">2009 – 2013</span><div><h3>Műszaki előkészítő · Alfa Group Facility Management Kft.</h3></div></li>
+          <li><span class="yr">2004 – 2009</span><div><h3>Műszaki menedzser · Miskolci Egyetem</h3><p>Környezetvédelmi és energiagazdálkodási szakirány. Később: létesítménygazdálkodási menedzser (WIFI, 2014), ESG szakértő (PwC, 2024), üzletfejlesztési szakértő és vezetői kompetenciák (LABA).</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="col">Előadások</h3>
+        <ul class="talk-list">
+          <li><span class="y">2026</span><div><b>A belső folyamatok optimalizálása és a hatékony adatelemzés</b><span>Épületüzemeltetési szakmai nap · MOL székház</span></div></li>
+          <li><span class="y">2025</span><div><b>Szoftverek, adatok, karbonlábnyom</b><span>LEO szakmai reggeli</span></div></li>
+          <li><span class="y">2025</span><div><b>A szoftveres adatgyűjtés szerepe a kórházüzemeltetésben</b><span>Kórházüzemeltetési szakmai nap · Lurdy Ház</span></div></li>
+          <li><span class="y">2023</span><div><b>A jövő benchmark-kutatása</b><span>Panelbeszélgetés · LEO 10 éves jubileum</span></div></li>
+          <li><span class="y">2022</span><div><b>Az adatok ereje az FM-ben: miért van szükség adattárházra?</b><span>HFMC konferencia</span></div></li>
         </ul>
       </div>
-      <div class="why-card">
-        <h3>Amit hozok</h3>
-        <ul>
-          <li><span><b>Szakmai mélység:</b> 16+ év létesítménygazdálkodás, a terepi üzemeltetéstől a CAFM/IWMS rendszerek bevezetéséig.</span></li>
-          <li><span><b>Üzleti szemlélet:</b> üzemeltetési projektvezetőként rendre 25–30%-kal túlteljesítettem az éves tervszámokat, és két vállalkozást építettem fel a nulláról.</span></li>
-          <li><span><b>Kommunikáció és közösségépítés:</b> szakmai cikkek, előadások, workshopok. TED-nagykövetként országosan egy időben zajló beszélgetős esteket szerveztem. A PET Kupában a vállalati kapcsolatok munkacsoport tagja és a szemléletformálás és oktatás munkacsoport vezetője voltam, valamint én szerveztem meg az I. Marosi PET Kupát.</span></li>
-          <li><span><b>Közszféra, nagyvállalatok és országos hálózatok:</b> KEF országos kórházüzemeltetés, Semmelweis Egyetem, ELTE, Corvinus, MNB Ingatlan, GDF SUEZ, Dunamenti Erőmű, valamint az országos hibaelhárítási és karbantartási hálózat a UPC és az Euronics számára.</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="referenciak" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">Referenciák</div>
-      <h2>Eredmények, amelyekre építhetek</h2>
-    </div>
-    <div class="refs">
-      <article class="ref leo">
-        <div class="meta">LEO Benchmarking munkacsoport</div>
-        <h3>FM benchmarking adattár</h3>
-        <p>A 2014 óta hat kötetben megjelent mérőszámok adatbázisa mintegy 1500 épületre bővült. A szoftverfejlesztést az ötlettől a megvalósításig koordináltam.</p>
-        <p class="result">Egyéves előkészítés után fél év alatt készült el. A kötetek előkészítését <b>két évről hat hónapra</b> rövidíti, és az egyesület bármely kutatását támogatja.</p>
-      </article>
-      <article class="ref leo">
-        <div class="meta">LEO munkacsoport · 2026–</div>
-        <h3>Stratégiai és értékalapú üzemeltetés</h3>
-        <p>Győri Gyulával azzal a céllal alapítottuk, hogy az épületüzemeltetést stratégiai szintre emeljük.</p>
-        <p class="result">A <b>MÉRTÉK rendszer</b>, az üzemeltetés minőségét mérő módszertan, valamint a döntési kockázati mátrix és az etikus üzemeltetés kézikönyve.</p>
-      </article>
-      <article class="ref leo">
-        <div class="meta">LEO PropTech munkacsoport · 2025–2026</div>
-        <h3>LEO 310 BIM-ajánlás</h3>
-        <p>A tervezői BIM-modellek és az üzemeltetési gyakorlat közötti szakadék áthidalása.</p>
-        <p class="result">Az 1.0-s verzió 2025 novemberében jelent meg, a bővített 2.0-s verzió 2026-ban készül.</p>
-      </article>
-      <article class="ref">
-        <div class="meta">Kraft FM Kft. · 2013–2019</div>
-        <h3>Üzemeltetési projektvezetés</h3>
-        <p>Ipari létesítmények, irodaházak, különleges projektek és országos hálózatok, a tenderárazástól a havi kontrollingig.</p>
-        <p class="result">Az éves tervszámok rendszeres, <b>25–30%-os túlteljesítése</b>, országos hibaelhárítási hálózat kiépítése.</p>
-      </article>
-      <article class="ref">
-        <div class="meta">ArchiFM International Kft. · 2021–2024</div>
-        <h3>CAFM-bevezetések</h3>
-        <p>ELTE, Corvinus Egyetem, MNB Ingatlan, Várkapitányság, Nemzetbiztonsági Szakszolgálat, MR Közösségi Lakásalap, Gránit-Pólus (Westend).</p>
-        <p class="result">Digitális átállás, optimalizált FM folyamatok, <b>ArchiFM Adattárház</b>.</p>
-      </article>
-      <article class="ref">
-        <div class="meta">Bee Wise Kft. · IBM TRIRIGA · 2024–</div>
-        <h3>IWMS a kórházüzemeltetésben</h3>
-        <p>A Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetése, a Semmelweis Egyetem pilotprojektje és a Yettel.</p>
-        <p class="result">Digitális elszámolás <b>elektronikus teljesítésigazolással</b> és többszintű jóváhagyással.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="eletut" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">Életút</div>
-      <h2>A terepről a stratégiáig</h2>
-    </div>
-    <ol class="path">
-      <li><span class="yr">2024 –</span><div><h3>IT projektmenedzser, FM szakértő · Bee Wise Kft.</h3><p>Az országos kórházüzemeltetés szoftveres támogatása, szervezetfejlesztési workshopok, szakmai cikkek és előadások.</p></div></li>
-      <li><span class="yr">2021 – 2024</span><div><h3>Senior projektmenedzser, FM szakértő · ArchiFM International Kft.</h3><p>Az ArchiFM rendszer felépítése és bevezetése, az ArchiFM Adattárház kialakítása.</p></div></li>
-      <li><span class="yr">2019 – 2022</span><div><h3>Ügyvezető · Karma Modell Kft. · egyéni vállalkozó</h3><p>A budapesti Garbhadípa Akadémia felépítése, mellette a nyíregyházi Energiaközpont természetgyógyász központ létrehozása és működtetése.</p></div></li>
-      <li><span class="yr">2013 – 2019</span><div><h3>Üzemeltetési projektvezető · Kraft FM Kft.</h3><p>Épületek teljes körű üzemeltetése, csapatok irányítása, tenderek, pénzügyi tervezés és kontrolling.</p></div></li>
-      <li><span class="yr">2009 – 2013</span><div><h3>Műszaki előkészítő · Alfa Group Facility Management Kft.</h3><p>Épületüzemeltetési és létesítménygazdálkodási feladatok előkészítése és dokumentálása.</p></div></li>
-      <li><span class="yr">2004 – 2009</span><div><h3>Műszaki menedzser · Miskolci Egyetem</h3><p>Környezetvédelmi és energiagazdálkodási szakirány. Később: létesítménygazdálkodási menedzser (WIFI, 2014), ESG szakértő (PwC, 2024), üzletfejlesztési szakértő és vezetői kompetenciák (LABA).</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section id="eloadasok" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">Előadások és panelek</div>
-      <h2>A szakmai nyilvánosság előtt</h2>
-    </div>
-    <div class="talks">
-      <article class="talk"><span class="y">2026</span><h3>A belső folyamatok optimalizálása és a hatékony adatelemzés</h3><span>Épületüzemeltetési szakmai nap · MOL székház</span></article>
-      <article class="talk"><span class="y">2025</span><h3>Szoftverek, adatok, karbonlábnyom</h3><span>LEO szakmai reggeli</span></article>
-      <article class="talk"><span class="y">2025</span><h3>A szoftveres adatgyűjtés szerepe a kórházüzemeltetésben</h3><span>Kórházüzemeltetési szakmai nap · Lurdy Ház</span></article>
-      <article class="talk panel"><span class="y">2023</span><h3>A jövő benchmark-kutatása</h3><span>Panelbeszélgetés a LEO 10 éves jubileumán Décsi Gábor moderálásával, Ruzsinszki Tiborral és Kuczogi Lászlóval. A panelen felvázolt jövőkép azóta az adattárban valósult meg.</span></article>
-      <article class="talk"><span class="y">2022</span><h3>Az adatok ereje az FM-ben: miért van szükség adattárházra?</h3><span>HFMC konferencia</span></article>
     </div>
   </div>
 </section>
 
 <section id="kozosseg" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">Közösség és szabadidő</div>
-      <h2>Amit a munkán túl építek</h2>
-      <p>Hiszem, hogy közösség nélkül nincs túlélés. Ezért a szakmán belül és azon túl is szervezek, mozgósítok és szemléletet formálok.</p>
-    </div>
     <div class="two">
       <div class="box">
         <h3>Közösségi szerepvállalás</h3>
@@ -623,6 +715,10 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
         </div>
         <p><b>KenderHáz Napló:</b> készülő YouTube-csatornám egy kenderbeton ház építését követi végig az alapozástól, és közérthetően mutatja be az ökoépítészetet.</p>
       </div>
+    </div>
+    <div class="closing">
+      <p>Nem új egyesületet akarok építeni, hanem kibontakoztatni azt, ami már megvan.</p>
+      <span>Berberovics-Sóvári Viktória</span>
     </div>
   </div>
 </section>
