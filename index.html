@@ -328,6 +328,12 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
 .wg-foot { margin: 0; color: var(--muted); font-size: .92rem; }
 @media (max-width: 860px) { .wg { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .wg { grid-template-columns: 1fr; } }
+.quickwins { margin-top: 36px; display: grid; grid-template-columns: 220px 1fr; gap: 20px; align-items: center; padding: 20px 24px; border-radius: 16px; background: color-mix(in srgb, var(--mint) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--mint) 35%, transparent); }
+.quickwins .qw-title { font-family: var(--display); font-weight: 600; font-size: 1.05rem; color: #0B8A6C; line-height: 1.3; }
+.quickwins ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.quickwins li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; font-size: .93rem; color: var(--ink); line-height: 1.4; }
+.quickwins li::before { content: "✓"; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .75rem; font-weight: 700; color: #fff; background: var(--mint); }
+@media (max-width: 860px) { .quickwins { grid-template-columns: 1fr; } .quickwins ul { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -596,7 +602,6 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
           <li>A meglévő tudásanyagok és termékek felmérése</li>
           <li>A Portfolio-együttműködés rendezése, első egyeztetések a társszövetségekkel és a EuroFM-mel</li>
         </ul>
-        <div class="quick"><b>Gyors eredmények:</b> termékcsomag a webshopban, a kommunikációért felelős alelnökkel egyeztetve tartalomnaptár és rendszeres hírlevél, az első LEO Kör-este próbaként.</div>
       </article>
       <article>
         <div class="when">Első év</div>
@@ -621,10 +626,18 @@ footer .wrap { border-top: 1px solid color-mix(in srgb, var(--on-night) 14%, tra
         </ul>
       </article>
     </div>
+    <div class="quickwins">
+      <span class="qw-title">Gyors eredmények az első 100 napban</span>
+      <ul>
+        <li>Termékcsomag a webshopban</li>
+        <li>Tartalomnaptár és rendszeres hírlevél, a kommunikációért felelős alelnökkel egyeztetve</li>
+        <li>Az első LEO Kör-este, próbaként</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section id="miert">
+<section id="miert" style="padding-top:24px">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Miért én</div>
